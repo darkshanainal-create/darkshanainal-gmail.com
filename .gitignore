@@ -1,0 +1,7 @@
+# Cr.env
+.venv/
+venv/
+__pycache__/
+cloudai_data/
+.streamlit/secrets.tomleated by venv; see https://docs.python.org/3/library/venv.html
+*
